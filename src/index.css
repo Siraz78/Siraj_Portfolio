@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page: #FAF7F2;
+  --bg-surface: #FFFFFF;
+  --bg-card-subtle: #F3EFE6;
+  --bg-pill: #EFECE3;
+  --ink-primary: #111114;
+  --ink-secondary: #484852;
+  --ink-muted: #6C6C77;
+  --border-subtle: #E2DDD0;
+  --border-strong: #111114;
+  --accent-blue: #3341FF;
+  --accent-lime: #B8F228;
+  --accent-orange: #FF6B35;
+  --card-lavender: #D8DCFF;
+  --card-lavender-border: #BCC2FF;
+  --card-lime: #DCF79E;
+  --card-lime-border: #C2E56E;
+}
+
+.dark {
+  --bg-page: #0D0E12;
+  --bg-surface: #15171E;
+  --bg-card-subtle: #191C24;
+  --bg-pill: #212530;
+  --ink-primary: #F5F4EE;
+  --ink-secondary: #C5C6D0;
+  --ink-muted: #8E909E;
+  --border-subtle: #262936;
+  --border-strong: #F5F4EE;
+  --accent-blue: #5B67FF;
+  --accent-lime: #B8F228;
+  --accent-orange: #FF7B47;
+  --card-lavender: #1B1F42;
+  --card-lavender-border: #2D346E;
+  --card-lime: #1B2913;
+  --card-lime-border: #2F4B1F;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-page);
+    color: var(--ink-primary);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--ink-primary);
+    transition: background-color 0.25s ease, color 0.25s ease;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #B8F228;
+    color: #111114;
+  }
+}
+
+.font-display {
+  font-family: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-mono-code {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.font-hand {
+  font-family: 'Caveat', cursive;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(-1.5deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(-0.5deg);
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulseDot {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.65;
+    transform: scale(1.2);
+  }
+}
+
+.animate-float-badge {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spinSlow 24s linear infinite;
+}
+
+.animate-pulse-dot {
+  animation: pulseDot 2s ease-in-out infinite;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-page);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-muted);
+}
