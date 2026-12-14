@@ -88,18 +88,19 @@ export function Hero({ onOpenContact }: HeroProps) {
           </div>
 
           {/* Tagline */}
-          <p className="mt-6 font-display text-2xl font-bold tracking-tight text-[var(--ink-primary)] sm:text-[2rem]">
+          <p className="mt-6 font-display text-2xl font-bold tracking-tight text-[var(--ink-primary)] sm:text-[1.9rem]">
             Sharp frontends.{' '}
-            <span className="relative inline-block">
-              Scalable full-stack systems.
+            <span className="relative inline-block pb-1">
+              Full-stack systems.
               <svg
                 viewBox="0 0 260 14"
                 fill="none"
-                className="absolute -bottom-1.5 left-0 w-full text-[#FF6B35]"
+                preserveAspectRatio="none"
+                className="absolute -bottom-1 left-0 h-3 w-full text-[#FF6B35]"
                 aria-hidden="true"
               >
                 <path
-                  d="M2 8C72 3 185 3 258 9"
+                  d="M2 9C72 4 185 4 258 9"
                   stroke="currentColor"
                   strokeWidth="4"
                   strokeLinecap="round"
@@ -235,7 +236,7 @@ export function Hero({ onOpenContact }: HeroProps) {
             <div className="px-3.5 py-2.5 font-hand text-xl leading-tight font-bold text-[#111114]">
               Currently building:
               <br />
-              React UIs + Spring / Node APIs
+              React UIs &amp; Spring APIs
             </div>
           </div>
         </div>
